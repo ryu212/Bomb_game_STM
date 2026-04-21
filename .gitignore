@@ -1,0 +1,8 @@
+*.cproject
+*.project
+*.cworkspace
+*.workspace
+*.launch
+Debug/
+*.ioc
+.settings/
